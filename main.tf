@@ -12,6 +12,6 @@ provider "azurerm" {
   features {}
   }
 resource "azurerm_resource_group" "rg1" {
-  name     = "rg-david"
+  name     = "rg-david1"
   location = "East US"
 }
